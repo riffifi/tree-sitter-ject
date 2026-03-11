@@ -1,7 +1,4 @@
 //! This crate provides Ject language support for the tree-sitter parsing library.
-//!
-//! To use this crate, add it as a dependency in your Cargo.toml, then use the
-//! `language` function to get the tree-sitter Language for Ject.
 
 pub const GRAMMAR: &str = include_str!("../../src/grammar.json");
 pub const HIGHLIGHTS_QUERY: &str = include_str!("../../queries/highlights.scm");
@@ -13,7 +10,7 @@ pub const OUTLINE_QUERY: &str = include_str!("../../queries/outline.scm");
 pub const INDENTS_QUERY: &str = include_str!("../../queries/indents.scm");
 
 pub fn language() -> tree_sitter::Language {
-    unsafe { tree_sitter_ject() }
+    tree_sitter_ject()
 }
 
 extern "C" {
