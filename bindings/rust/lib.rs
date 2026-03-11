@@ -10,7 +10,7 @@ pub const OUTLINE_QUERY: &str = include_str!("../../queries/outline.scm");
 pub const INDENTS_QUERY: &str = include_str!("../../queries/indents.scm");
 
 pub fn language() -> tree_sitter::Language {
-    tree_sitter_ject()
+    unsafe { tree_sitter_ject() }
 }
 
 extern "C" {
