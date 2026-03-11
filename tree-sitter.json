@@ -1,0 +1,23 @@
+{
+  "grammars": [
+    {
+      "name": "ject",
+      "camelcase": "Ject",
+      "scope": "source.ject",
+      "file-types": ["ject", "jt"],
+      "injection-regex": "ject"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": ["Ject Language Team"],
+    "description": "Tree-sitter grammar for Ject programming language",
+    "links": {
+      "repository": "https://github.com/riffifi/tree-sitter-ject"
+    }
+  },
+  "bindings": {
+    "rust": true
+  }
+}

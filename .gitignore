@@ -1,6 +1,0 @@
-target/
-*.so
-*.dll
-*.dylib
-*.o
-*.a
