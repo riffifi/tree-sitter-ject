@@ -1,0 +1,17 @@
+[package]
+name = "tree-sitter-ject"
+version = "1.0.0"
+edition = "2021"
+description = "Tree-sitter grammar for Ject programming language"
+authors = ["Ject Language Team <team@ject.dev>"]
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+path = "bindings/rust/lib.rs"
+
+[dependencies]
+tree-sitter = "0.20"
+
+[build-dependencies]
+cc = "1.0"
